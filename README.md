@@ -2,7 +2,7 @@
 
 **Yakınındaki yerleri keşfet, rotanı paylaş ve arkadaşlarınla şehir görevlerine katıl.** BugünNereye, şehir keşfini sosyal özellikler ve ekip görevleriyle birleştiren bir Android uygulaması.
 
-[Uygulamayı keşfet ve Android sürümüne ulaş](https://bugunnereye.meccode.com)
+[Uygulamayı keşfet ve Android sürümüne ulaş](https://bugunnereye.meccode.com) · [Ana proje deposu](https://github.com/duyguozkan/bugunnereye) (erişim gerekli)
 
 ## Uygulamadan ekranlar
 
@@ -40,6 +40,12 @@
 
 ## Teknolojiler
 
-**Mobil** · Flutter, Dart, Android  
-**Sunucu** · Python, FastAPI  
-**Sürüm kontrolü** · Git, GitHub
+| Katman | Teknoloji |
+| --- | --- |
+| **Mobil** | Flutter, Dart, Riverpod, go_router, flutter_map |
+| **Sunucu** | Go, chi, pgx, sqlc, goose, asynq, WebSocket |
+| **Veri ve medya** | PostgreSQL, PostGIS, Valkey, SeaweedFS (S3) |
+| **Altyapı** | Docker Compose, Caddy, Prometheus, Loki |
+| **API sözleşmesi** | OpenAPI |
+
+Kurulum, demo verisi ve test komutları [ana proje deposunun README’sinde](https://github.com/duyguozkan/bugunnereye#kurulum-docker) yer alıyor.
