@@ -1,0 +1,45 @@
+# BugünNereye
+
+**Yakınındaki yerleri keşfet, rotanı paylaş ve arkadaşlarınla şehir görevlerine katıl.** BugünNereye, şehir keşfini sosyal özellikler ve ekip görevleriyle birleştiren bir Android uygulaması.
+
+[Uygulamayı keşfet ve Android sürümüne ulaş](https://bugunnereye.meccode.com)
+
+## Uygulamadan ekranlar
+
+| Ana Sayfa | FİRAR | KOMBO |
+| :---: | :---: | :---: |
+| [<img src="screenshots/home.webp" alt="BugünNereye ana sayfası" width="215">](screenshots/home.webp) | [<img src="screenshots/firar.webp" alt="FİRAR keşif haritası" width="215">](screenshots/firar.webp) | [<img src="screenshots/kombo.webp" alt="KOMBO ekip görevleri" width="215">](screenshots/kombo.webp) |
+| Günün Keşfi ve modüllere hızlı erişim | Haritada yakın noktalar ve rotalar | Ekip kurma, ortak görevler ve sıralama |
+
+<details>
+<summary>Hareketli uygulama demosu</summary>
+
+<img src="https://raw.githubusercontent.com/duyguozkan/duyguozkan/main/bugunnereye-demo.gif" width="226" alt="Ana sayfa, FİRAR ve KOMBO ekranlarının hareketli demosu">
+
+</details>
+
+## Uygulamada neler var?
+
+- **FİRAR** · Haritada yakın yerleri keşfet ve rota oluştur.
+- **KOMBO** · Arkadaşlarınla ekip kur ve ortak görevleri tamamla.
+- **HERO X** · Şehir görevlerine katıl ve puan kazan.
+- **KAOS ve RADAR** · Mesajlaş ve yeni insanlarla eşleş.
+- **VİBE ve Dünyaya Açıl** · Hikâyeleri ve şehir keşiflerini paylaş.
+
+## Geliştirme ekibi
+
+| Ekip üyesi | Projedeki katkısı |
+| --- | --- |
+| **[Duygu Özkan](https://github.com/duyguozkan)** | Proje liderliği, iş bölümü, mobil arayüz tasarımı, modül entegrasyonu, Android test ve yayın. *Malikâne Sakinleri* oyun tasarımı. |
+| [Toprak Tuğra Sezgin](https://github.com/topraktugrasezgin) | FİRAR, harita, mekân arama ve rota akışları. |
+| [Nisa Yaşar](https://github.com/nisayasar104) | Hesap, profil, VİBE ve HERO X akışları. |
+| [Şaziye Nur Ekici](https://github.com/nurekici0saziye-ux) | RADAR eşleştirme, KAOS mesajlaşma ve OYUN. |
+| [Emir Özlütıraş](https://github.com/emirozlutiras) | KOMBO ekip görevleri, cüzdan ve ödüller. |
+
+**Teknik danışmanlık ve geliştirme desteği** · [Emir Çeliksu](https://github.com/emirceliksu)
+
+## Teknolojiler
+
+**Mobil** · Flutter, Dart, Android  
+**Sunucu** · Python, FastAPI  
+**Sürüm kontrolü** · Git, GitHub
