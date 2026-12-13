@@ -28,13 +28,13 @@
 
 ## Geliştirme ekibi
 
-| Ekip üyesi | Projedeki katkısı |
+| Ekip üyesi | Güncel sorumlulukları |
 | --- | --- |
 | **[Duygu Özkan](https://github.com/duyguozkan)** | Proje liderliği, iş bölümü, mobil arayüz tasarımı, modül entegrasyonu, Android test ve yayın. *Malikâne Sakinleri* oyun tasarımı. |
 | [Toprak Tuğra Sezgin](https://github.com/topraktugrasezgin) | FİRAR, harita, mekân arama ve rota akışları. |
-| [Nisa Yaşar](https://github.com/nisayasar104) | Hesap, profil, VİBE ve HERO X akışları. |
-| [Şaziye Nur Ekici](https://github.com/nurekici0saziye-ux) | RADAR eşleştirme, KAOS mesajlaşma ve OYUN. |
-| [Emir Özlütıraş](https://github.com/emirozlutiras) | KOMBO ekip görevleri, cüzdan ve ödüller. |
+| [Nisa Yaşar](https://github.com/nisayasar104) | Hesap güvenliği, profil, VİBE gönderileri, hikâyeler ve keşif paylaşımları. |
+| [Şaziye Nur Ekici](https://github.com/nurekici0saziye-ux) | Kullanıcı arama, arkadaşlık ve takip istekleri, RADAR eşleştirme, KAOS mesajlaşma ve OYUN. |
+| [Emir Özlütıraş](https://github.com/emirozlutiras) | KOMBO ekip görevleri, HERO X iyilik görevleri, cüzdan ve ödüller. |
 
 **Teknik danışmanlık ve geliştirme desteği** · [Emir Çeliksu](https://github.com/emirceliksu)
 
