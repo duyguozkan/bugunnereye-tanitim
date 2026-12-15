@@ -28,13 +28,13 @@
 
 ## Geliştirme ekibi
 
-| Ekip üyesi | Güncel sorumlulukları |
-| --- | --- |
-| **[Duygu Özkan](https://github.com/duyguozkan)** | Proje liderliği, iş bölümü, mobil arayüz tasarımı, modül entegrasyonu, Android test ve yayın. *Malikâne Sakinleri* oyun tasarımı. |
-| [Toprak Tuğra Sezgin](https://github.com/topraktugrasezgin) | FİRAR, harita, mekân arama ve rota akışları. |
-| [Nisa Yaşar](https://github.com/nisa-yasar) | Hesap güvenliği, profil, VİBE gönderileri, hikâyeler ve keşif paylaşımları. |
-| [Şaziye Nur Ekici](https://github.com/saziyenurekici) | Kullanıcı arama, arkadaşlık ve takip istekleri, RADAR eşleştirme, KAOS mesajlaşma ve OYUN. |
-| [Emir Özlütıraş](https://github.com/emirozlutiras) | KOMBO ekip görevleri, HERO X iyilik görevleri, cüzdan ve ödüller. |
+| Ekip üyesi | Sorumlulukları | Tasarladığı oyun |
+| --- | --- | --- |
+| **[Duygu Özkan](https://github.com/duyguozkan)** | Proje liderliği, iş bölümü, arayüz tasarımı ve modül entegrasyonu. Ortak API ve veri altyapısının koordinasyonu, medya ve bildirim altyapısı, yönetim paneli, kalite kontrol, Android testleri, yayın süreci ve tanıtım sitesi. Şaziye Nur ile birlikte OYUN sayfasının yönetimi. | Malikâne Sakinleri |
+| [Toprak Tuğra Sezgin](https://github.com/topraktugrasezgin) | FİRAR haritası, mekân arama, mesafe ve tahmini varış süresi. Keşfet filtreleri, Günün Keşfi, etkinlikler ve Rotayı Devret. Dünyaya Açıl’ın konum ve harita özellikleri, SİNYAL yakınlık hesabı, Adımsayar, adım düelloları, ekip yarışları, yürüyüş ve GPS ile koşu takibi. | Kim Bu Katil? |
+| [Nisa Yaşar](https://github.com/nisa-yasar) | Hesap güvenliği, gizlilik, profil düzenleme, engelleme ve şikâyet işlemleri. VİBE gönderileri, yorumlar, tepkiler ve hikâyeler. SİNYAL ve FREKANS için hikâye içerikleri, Dünyaya Açıl’da fotoğraflı keşif paylaşımları ve yayın öncesi inceleme. | Kül Dağı |
+| [Şaziye Nur Ekici](https://github.com/saziyenurekici) | VİBE’de kullanıcı arama, arkadaşlık ve takip istekleri. RADAR’da eşleşme ve güven puanı, KAOS’ta birebir ve grup sohbetleri, sesli ve görüntülü aramalar, birlikte YouTube izleme. Duygu ile birlikte OYUN sayfasının yönetimi. | Kayıp Mektup |
+| [Emir Özlütıraş](https://github.com/emirozlutiras) | KOMBO’da ekip yönetimi, duraklı görevler, haftalık sıralama ve ekip adım toplamının gösterimi. HERO X iyilik görevleri, fotoğraflı kanıtların incelenmesi ve görev takibi. Keşif Cüzdanı, puan işlemleri, ödüller, kuponlar, rozetler ve teslim takibi. | Frekans 09: Yankı Protokolü |
 
 **Teknik danışmanlık ve geliştirme desteği** · [Emir Çeliksu](https://github.com/emirceliksu)
 
